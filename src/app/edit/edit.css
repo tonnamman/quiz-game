@@ -1,0 +1,145 @@
+.inputBox {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: white;
+}
+
+.inputBox::placeholder {
+  color: #9ca3af;
+}
+
+.questionList {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.questionItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f2937;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.questionText {
+  font-size: 14px;
+}
+
+.deleteButton {
+  background: #ef4444;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.deleteButton:hover {
+  background: #dc2626;
+}
+
+.formSection {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.formLabel {
+  font-size: 14px;
+  margin-top: 12px;
+  opacity: 0.8;
+}
+
+.inputBox {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: white;
+  font-size: 15px;
+}
+
+.inputBox:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.addButton {
+  margin-top: 20px;
+  background: #3b82f6;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.addButton:hover {
+  background: #2563eb;
+}
+
+.formHint {
+  font-size: 13px;
+  opacity: 0.6;
+  margin-top: 5px;
+}
+
+.formContainer {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.formLabel {
+  font-size: 14px;
+  margin-top: 12px;
+  opacity: 0.8;
+}
+
+.inputBox {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #374151;
+  background: #1f2937;
+  color: white;
+  font-size: 15px;
+}
+
+.inputBox:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.addButton {
+  margin-top: 20px;
+  background: #3b82f6;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.addButton:hover {
+  background: #2563eb;
+}
+
+.formNote {
+  font-size: 13px;
+  opacity: 0.6;
+  margin-top: 8px;
+}
+
+
